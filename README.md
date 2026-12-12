@@ -44,4 +44,4 @@ https://instasize.com/api/image/fd6f0be47fa8570da2a6a68174c05b68fb65af819e2d827d
 
 ## video of SentinelView:
 
-https://www.veed.io/view/d2560bfe-693a-48a1-abcb-0088af031b89?panel=share&source=landingPage
+https://canva.link/5a47jr7zlu66dmr
