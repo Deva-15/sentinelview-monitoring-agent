@@ -1,0 +1,8 @@
+{
+  "name": "SentinelView",
+  "description": "Windows Process & Service Threat Monitoring System for explainable, read-only endpoint telemetry and rule-based investigation leads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

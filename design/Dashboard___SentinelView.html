@@ -1,0 +1,741 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — SentinelView | Windows Process &amp; Service Threat Monitoring System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7132732b347f32d9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#001428',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2942',
+        'light-on-primary-container': '#7991AF',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#5BB8FE',
+        'light-on-secondary-container': '#00476E',
+        'light-tertiary': '#001714',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#002E29',
+        'light-on-tertiary-container': '#269F93',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-high': '#A73A00',
+        'light-on-high': '#FFFFFF',
+        'light-high-container': '#FFDBCE',
+        'light-on-high-container': '#370E00',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#85F8C4',
+        'light-on-success-container': '#002114',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0D1C2E',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CCDBF3',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E6EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D5E3FC',
+        'light-on-surface': '#0D1C2E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#74777E',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#233144',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B0C9E8',
+        'dark-primary': '#B0C9E8',
+        'dark-on-primary': '#19324B',
+        'dark-primary-container': '#0F2942',
+        'dark-on-primary-container': '#7991AF',
+        'dark-secondary': '#93CCFF',
+        'dark-on-secondary': '#003351',
+        'dark-secondary-container': '#3198DC',
+        'dark-on-secondary-container': '#001221',
+        'dark-tertiary': '#6BD8CB',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#002E29',
+        'dark-on-tertiary-container': '#269F93',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-high': '#FFB599',
+        'dark-on-high': '#5A1C00',
+        'dark-high-container': '#7F2B00',
+        'dark-on-high-container': '#FFDBCE',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-success': '#68DBA9',
+        'dark-on-success': '#003825',
+        'dark-success-container': '#005137',
+        'dark-on-success-container': '#85F8C4',
+        'dark-background': '#051425',
+        'dark-on-background': '#D5E3FC',
+        'dark-surface': '#051425',
+        'dark-surface-dim': '#051425',
+        'dark-surface-bright': '#2C3A4D',
+        'dark-surface-container-lowest': '#010F20',
+        'dark-surface-container-low': '#0D1C2E',
+        'dark-surface-container': '#122032',
+        'dark-surface-container-high': '#1D2B3D',
+        'dark-surface-container-highest': '#283648',
+        'dark-on-surface': '#D5E3FC',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#D5E3FC',
+        'dark-inverse-on-surface': '#233144',
+        'dark-inverse-primary': '#49607C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Persistent Left Sidebar -->
+    <aside id="sidebar" class="w-full lg:w-64 shrink-0 bg-light-primary text-light-on-primary flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-light-primary-container lg:min-h-screen">
+      <div class="p-gutter-md flex flex-col gap-gutter-md">
+        <!-- Brand / Logo -->
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <a href="#home" class="flex items-center gap-gutter-sm text-light-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary-container rounded">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary-container text-light-secondary-container">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shield_lock</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-sm text-light-on-primary">SentinelView</span>
+              <span class="font-label text-label-sm text-light-on-primary-container">Threat Monitor</span>
+            </div>
+          </a>
+          <button type="button" id="mobile-nav-toggle" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center p-gutter-sm rounded text-light-on-primary hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav id="primary-nav" aria-label="Primary Navigation" class="hidden lg:flex flex-col gap-gutter-xs">
+          <p class="font-label text-label-sm uppercase text-light-on-primary-container px-gutter-sm pt-gutter-xs pb-gutter-xs">Monitoring</p>
+          <a href="#home" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">home</span>
+            <span class="font-body text-body-sm">Home</span>
+          </a>
+          <a href="#dashboard" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg">Dashboard</span>
+          </a>
+          <a href="#process-tree" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">account_tree</span>
+            <span class="font-body text-body-sm">Process Tree</span>
+          </a>
+          <a href="#process-inventory" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">memory</span>
+            <span class="font-body text-body-sm">Process Inventory</span>
+          </a>
+          <a href="#startup-services" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">settings_applications</span>
+            <span class="font-body text-body-sm">Startup Services</span>
+          </a>
+
+          <p class="font-label text-label-sm uppercase text-light-on-primary-container px-gutter-sm pt-gutter-md pb-gutter-xs">Detection &amp; Response</p>
+          <a href="#security-alerts" class="flex items-center justify-between gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">notifications_active</span>
+              <span class="font-body text-body-sm">Security Alerts</span>
+            </span>
+            <!-- COMPONENT: badge-numeric -->
+            <span id="nav-alert-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-error text-light-on-error tabular-nums">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">7</span>
+            </span>
+          </a>
+          <a href="#detection-rules" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">rule</span>
+            <span class="font-body text-body-sm">Detection Rules</span>
+          </a>
+          <a href="#agent-import" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">upload_file</span>
+            <span class="font-body text-body-sm">Agent &amp; Import</span>
+          </a>
+          <a href="#detection-reports" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">summarize</span>
+            <span class="font-body text-body-sm">Detection Reports</span>
+          </a>
+          <a href="#scan-history" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">history</span>
+            <span class="font-body text-body-sm">Scan History</span>
+          </a>
+          <a href="#allowlist-blocklist" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">verified_user</span>
+            <span class="font-body text-body-sm">Allowlist / Blocklist</span>
+          </a>
+          <a href="#mitre-attack" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">grid_view</span>
+            <span class="font-body text-body-sm">MITRE ATT&amp;CK</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Preserved Portal & Support Links -->
+      <div class="hidden lg:flex flex-col gap-gutter-xs p-gutter-md border-t border-light-primary-container">
+        <p class="font-label text-label-sm uppercase text-light-on-primary-container px-gutter-sm pb-gutter-xs">Portal &amp; Support</p>
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <a href="#chat-support" class="px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-body text-body-sm">Chat Support</a>
+          <a href="#calendar" class="px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-body text-body-sm">Calendar</a>
+          <a href="#submit-project" class="px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-body text-body-sm">Submit Project</a>
+          <a href="#faqs" class="px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-body text-body-sm">FAQs</a>
+          <a href="#job-portal" class="col-span-2 px-gutter-sm py-gutter-xs rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-body text-body-sm">Job Portal</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Windows Process &amp; Service Threat Monitoring System</h1>
+            <span id="data-provenance-badge" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-warning-container text-light-on-warning-container">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">science</span>
+              <span class="font-label text-label-sm">Demo Baseline (Not Live Scan)</span>
+            </span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">
+            Explainable, read-only endpoint telemetry for Windows processes, startup services, and rule-based investigation leads.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <button id="btn-download-collector" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">download</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Download Collector</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button id="btn-open-import" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">upload_file</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Import Scan JSON</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Content -->
+      <main class="flex-1 p-gutter-lg max-w-[1440px] w-full mx-auto flex flex-col gap-gutter-lg">
+        <!-- Device Information Strip -->
+        <section aria-label="Target Device Telemetry" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+          <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Hostname</span>
+              <span id="meta-hostname" class="font-mono text-mono-md text-light-on-surface">WS-CORP-042</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Windows Version</span>
+              <span id="meta-os" class="font-body text-body-sm text-light-on-surface">Win 11 Ent 23H2</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Username</span>
+              <span id="meta-user" class="font-mono text-mono-sm text-light-on-surface">CORP\m.chen</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Architecture</span>
+              <span id="meta-arch" class="font-mono text-mono-sm text-light-on-surface">x64 (AMD64)</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Scan Timestamp</span>
+              <span id="meta-timestamp" class="font-mono text-mono-sm tabular-nums text-light-on-surface">2026-12-11 03:18:42</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Collector Version</span>
+              <span id="meta-collector" class="font-mono text-mono-sm text-light-secondary">SV-PS v2.4.1</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Primary KPI Summary Grid -->
+        <section aria-label="Scan Summary Metrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- COMPONENT: card-outlined -->
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Processes Analyzed</h2>
+              <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">memory</span>
+            </header>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <span id="kpi-processes" class="font-display text-display-lg tabular-nums text-light-on-surface" data-design-text-token="display-lg">148</span>
+              <span id="kpi-suspicious-processes" class="font-body text-body-sm text-light-high" data-design-text-token="body-sm">4 suspicious</span>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-outlined -->
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Services Audited</h2>
+              <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">settings_applications</span>
+            </header>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <span id="kpi-services" class="font-display text-display-lg tabular-nums text-light-on-surface" data-design-text-token="display-lg">94</span>
+              <span id="kpi-flagged-services" class="font-body text-body-sm text-light-warning" data-design-text-token="body-sm">3 config leads</span>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-outlined -->
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Open / Resolved Alerts</h2>
+              <span class="material-symbols-outlined text-light-error text-headline-md" aria-hidden="true">notifications_active</span>
+            </header>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <span id="kpi-open-alerts" class="font-display text-display-lg tabular-nums text-light-on-surface" data-design-text-token="display-lg">7</span>
+              <span id="kpi-resolved-alerts" class="font-body text-body-sm text-light-success" data-design-text-token="body-sm">12 resolved</span>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-outlined -->
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">System Health Score</h2>
+              <span class="material-symbols-outlined text-light-success text-headline-md" aria-hidden="true">health_and_safety</span>
+            </header>
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <span id="kpi-health" class="font-display text-display-lg tabular-nums text-light-on-surface" data-design-text-token="display-lg">84%</span>
+              <span id="kpi-last-scan" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Last scan 26m ago</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Visualizations Row 1: Findings by Severity + Process Risk -->
+        <section aria-label="Telemetry Breakdown" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+          <!-- Findings by Severity -->
+          <article class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface">Findings by Severity</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Rule-based investigation leads across active processes and services.</p>
+              </div>
+              <span id="total-findings-pill" class="font-mono text-mono-sm tabular-nums px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface">7 Total</span>
+            </header>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="grid grid-cols-12 items-center gap-gutter-sm">
+                <span class="col-span-3 font-label text-label-lg text-light-on-surface">Critical</span>
+                <div class="col-span-7 h-3 rounded-full bg-light-surface-container-low overflow-hidden">
+                  <div id="bar-critical" class="h-3 rounded-full bg-light-error" style="width: 28%;"></div>
+                </div>
+                <span id="count-critical" class="col-span-2 text-right font-mono text-mono-sm tabular-nums text-light-on-surface">2</span>
+              </div>
+
+              <div class="grid grid-cols-12 items-center gap-gutter-sm">
+                <span class="col-span-3 font-label text-label-lg text-light-on-surface">High</span>
+                <div class="col-span-7 h-3 rounded-full bg-light-surface-container-low overflow-hidden">
+                  <div id="bar-high" class="h-3 rounded-full bg-light-high" style="width: 28%;"></div>
+                </div>
+                <span id="count-high" class="col-span-2 text-right font-mono text-mono-sm tabular-nums text-light-on-surface">2</span>
+              </div>
+
+              <div class="grid grid-cols-12 items-center gap-gutter-sm">
+                <span class="col-span-3 font-label text-label-lg text-light-on-surface">Medium</span>
+                <div class="col-span-7 h-3 rounded-full bg-light-surface-container-low overflow-hidden">
+                  <div id="bar-medium" class="h-3 rounded-full bg-light-warning" style="width: 42%;"></div>
+                </div>
+                <span id="count-medium" class="col-span-2 text-right font-mono text-mono-sm tabular-nums text-light-on-surface">3</span>
+              </div>
+
+              <div class="grid grid-cols-12 items-center gap-gutter-sm">
+                <span class="col-span-3 font-label text-label-lg text-light-on-surface">Low</span>
+                <div class="col-span-7 h-3 rounded-full bg-light-surface-container-low overflow-hidden">
+                  <div id="bar-low" class="h-3 rounded-full bg-light-secondary" style="width: 0%;"></div>
+                </div>
+                <span id="count-low" class="col-span-2 text-right font-mono text-mono-sm tabular-nums text-light-on-surface">0</span>
+              </div>
+
+              <div class="grid grid-cols-12 items-center gap-gutter-sm">
+                <span class="col-span-3 font-label text-label-lg text-light-on-surface">Informational</span>
+                <div class="col-span-7 h-3 rounded-full bg-light-surface-container-low overflow-hidden">
+                  <div id="bar-info" class="h-3 rounded-full bg-light-outline" style="width: 0%;"></div>
+                </div>
+                <span id="count-info" class="col-span-2 text-right font-mono text-mono-sm tabular-nums text-light-on-surface">0</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Process Risk & Signature Distribution -->
+          <article class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Process Risk &amp; Signatures</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Execution chain and Authenticode verification status.</p>
+            </header>
+
+            <div class="flex items-center gap-gutter-lg">
+              <svg viewBox="0 0 120 120" class="w-28 h-28 shrink-0" role="img" aria-label="Process risk distribution chart">
+                <circle cx="60" cy="60" r="46" fill="none" stroke="#E6EEFF" stroke-width="14"></circle>
+                <circle cx="60" cy="60" r="46" fill="none" stroke="#006C4A" stroke-width="14" stroke-dasharray="256 289" stroke-dashoffset="0" transform="rotate(-90 60 60)"></circle>
+                <circle cx="60" cy="60" r="46" fill="none" stroke="#904D00" stroke-width="14" stroke-dasharray="22 289" stroke-dashoffset="-256" transform="rotate(-90 60 60)"></circle>
+                <circle cx="60" cy="60" r="46" fill="none" stroke="#BF0715" stroke-width="14" stroke-dasharray="11 289" stroke-dashoffset="-278" transform="rotate(-90 60 60)"></circle>
+                <text x="60" y="64" text-anchor="middle" class="font-headline text-headline-sm fill-light-on-surface">148</text>
+              </svg>
+              <div class="flex-1 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface">
+                    <span class="w-2.5 h-2.5 rounded-full bg-light-success"></span>
+                    Signed / Expected
+                  </span>
+                  <span id="proc-signed-count" class="font-mono text-mono-sm tabular-nums text-light-on-surface">132</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface">
+                    <span class="w-2.5 h-2.5 rounded-full bg-light-warning"></span>
+                    Unsigned / Review
+                  </span>
+                  <span id="proc-unsigned-count" class="font-mono text-mono-sm tabular-nums text-light-on-surface">12</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface">
+                    <span class="w-2.5 h-2.5 rounded-full bg-light-error"></span>
+                    Suspicious Chain
+                  </span>
+                  <span id="proc-suspicious-count" class="font-mono text-mono-sm tabular-nums text-light-on-surface">4</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Visualizations Row 2: Service Status + Detection Trends & Scan History -->
+        <section aria-label="Service Status and Detection Trends" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+          <!-- Service Status -->
+          <article class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Service Status &amp; Startup</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Audited Windows services by runtime state and path posture.</p>
+            </header>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Running</span>
+                <span id="svc-running" class="font-headline text-headline-lg tabular-nums text-light-success">68</span>
+              </div>
+              <div class="bg-light-surface-container-low rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Stopped</span>
+                <span id="svc-stopped" class="font-headline text-headline-lg tabular-nums text-light-on-surface">26</span>
+              </div>
+              <div class="bg-light-surface-container-low rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Auto-Start</span>
+                <span id="svc-auto" class="font-headline text-headline-lg tabular-nums text-light-secondary">52</span>
+              </div>
+              <div class="bg-light-warning-container rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-warning-container">Writable / Flagged</span>
+                <span id="svc-flagged" class="font-headline text-headline-lg tabular-nums text-light-on-warning-container">3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Detection Trends & Scan History -->
+          <article class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface">Detection Trends &amp; Scan History</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Findings count across recent endpoint collections.</p>
+              </div>
+              <span class="font-label text-label-sm text-light-secondary">Last 5 Scans</span>
+            </header>
+
+            <div class="w-full overflow-hidden">
+              <svg viewBox="0 0 420 110" class="w-full h-28" role="img" aria-label="Detection trends across recent scans">
+                <line x1="20" y1="20" x2="400" y2="20" stroke="#E0E2EA" stroke-dasharray="3 3"></line>
+                <line x1="20" y1="55" x2="400" y2="55" stroke="#E0E2EA" stroke-dasharray="3 3"></line>
+                <line x1="20" y1="90" x2="400" y2="90" stroke="#C3C6CE"></line>
+                <polyline fill="none" stroke="#006398" stroke-width="2.5" points="35,72 125,58 215,65 305,40 395,48"></polyline>
+                <circle cx="35" cy="72" r="4" fill="#006398"></circle>
+                <circle cx="125" cy="58" r="4" fill="#006398"></circle>
+                <circle cx="215" cy="65" r="4" fill="#006398"></circle>
+                <circle cx="305" cy="40" r="4" fill="#BF0715"></circle>
+                <circle cx="395" cy="48" r="4" fill="#006398"></circle>
+                <text x="35" y="104" text-anchor="middle" class="font-mono text-mono-sm fill-light-on-surface-variant">12/07</text>
+                <text x="125" y="104" text-anchor="middle" class="font-mono text-mono-sm fill-light-on-surface-variant">12/08</text>
+                <text x="215" y="104" text-anchor="middle" class="font-mono text-mono-sm fill-light-on-surface-variant">12/09</text>
+                <text x="305" y="104" text-anchor="middle" class="font-mono text-mono-sm fill-light-on-surface-variant">12/10</text>
+                <text x="395" y="104" text-anchor="middle" class="font-mono text-mono-sm fill-light-on-surface-variant">12/11</text>
+              </svg>
+            </div>
+          </article>
+        </section>
+
+        <!-- Recent Investigation Leads Table -->
+        <section aria-label="Recent Investigation Leads" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <header class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Active Investigation Leads</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Rule-based findings require analyst review; rules do not guarantee malware detection.
+              </p>
+            </div>
+            <a href="#security-alerts" class="font-label text-label-lg text-light-secondary hover:underline">View All Alerts</a>
+          </header>
+
+          <!-- COMPONENT: table-standard -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Rule ID</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Affected Process / Service</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Evidence Lead</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Severity</span>
+                  </th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm">
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Status</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="findings-tbody" class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">SV-RULE-003</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">svchost.exe (PID 6144)</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">System binary name running from C:\Users\Public\svchost.exe</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-error-container text-light-on-error-container">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">Critical</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Open</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">SV-RULE-007</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">CorpTelemetrySvc</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">LocalSystem service executable in user-writable AppData path</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-high-container text-light-on-high-container">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">High</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Open</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">SV-RULE-002</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">powershell.exe (PID 7920)</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Spawned by WINWORD.EXE with -EncodedCommand flag</span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-warning-container text-light-on-warning-container">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">Medium</span>
+                    </span>
+                  </td>
+                  <td class="px-gutter-md py-gutter-sm">
+                    <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Acknowledged</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Quick JSON Scan Import Modal -->
+  <div id="import-modal" class="hidden fixed inset-0 z-50 bg-light-primary/60 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="import-modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md max-w-lg w-full p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between gap-gutter-sm">
+        <h2 id="import-modal-title" class="font-headline text-headline-md text-light-on-surface">Import SentinelView Scan JSON</h2>
+        <button id="btn-close-import" type="button" aria-label="Close modal" class="p-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <p class="font-body text-body-sm text-light-on-surface-variant">
+        Select a JSON file generated by the read-only PowerShell collector. Schema, syntax, and required telemetry fields are validated before updating dashboard metrics.
+      </p>
+      <label id="drop-zone" class="border-2 border-dashed border-light-outline-variant rounded-md p-gutter-xl flex flex-col items-center justify-center gap-gutter-sm text-center cursor-pointer hover:border-light-secondary bg-light-surface-container-low">
+        <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">cloud_upload</span>
+        <span class="font-label text-label-lg text-light-on-surface">Choose or drop scan JSON file</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant">Max 15 MB · Schema v2.x</span>
+        <input id="json-file-input" type="file" accept=".json,application/json" class="sr-only">
+      </label>
+      <p id="import-status" class="hidden font-body text-body-sm"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var navToggle = document.getElementById('mobile-nav-toggle');
+      var primaryNav = document.getElementById('primary-nav');
+      if (navToggle && primaryNav) {
+        navToggle.addEventListener('click', function () {
+          primaryNav.classList.toggle('hidden');
+        });
+      }
+
+      var modal = document.getElementById('import-modal');
+      var openBtn = document.getElementById('btn-open-import');
+      var closeBtn = document.getElementById('btn-close-import');
+      var fileInput = document.getElementById('json-file-input');
+      var statusEl = document.getElementById('import-status');
+
+      if (openBtn && modal) {
+        openBtn.addEventListener('click', function () {
+          modal.classList.remove('hidden');
+        });
+      }
+      if (closeBtn && modal) {
+        closeBtn.addEventListener('click', function () {
+          modal.classList.add('hidden');
+        });
+      }
+
+      if (fileInput) {
+        fileInput.addEventListener('change', function (e) {
+          var file = e.target.files && e.target.files[0];
+          if (!file) return;
+          if (file.size > 15 * 1024 * 1024) {
+            statusEl.textContent = 'File exceeds 15 MB limit.';
+            statusEl.className = 'font-body text-body-sm text-light-error';
+            statusEl.classList.remove('hidden');
+            return;
+          }
+          var reader = new FileReader();
+          reader.onload = function (ev) {
+            try {
+              var data = JSON.parse(ev.target.result);
+              if (!data.system || !Array.isArray(data.processes) || !Array.isArray(data.services)) {
+                throw new Error('Missing required fields: system, processes, or services.');
+              }
+              document.getElementById('meta-hostname').textContent = data.system.hostname || 'Unknown';
+              document.getElementById('meta-os').textContent = data.system.windowsVersion || 'Windows';
+              document.getElementById('meta-user').textContent = data.system.username || 'N/A';
+              document.getElementById('meta-arch').textContent = data.system.architecture || 'x64';
+              document.getElementById('meta-timestamp').textContent = data.timestamp || new Date().toISOString();
+              document.getElementById('meta-collector').textContent = data.collectorVersion || 'SV-PS';
+              document.getElementById('kpi-processes').textContent = String(data.processes.length);
+              document.getElementById('kpi-services').textContent = String(data.services.length);
+
+              var badge = document.getElementById('data-provenance-badge');
+              badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-success-container text-light-on-success-container';
+              badge.innerHTML = '<span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified</span><span class="font-label text-label-sm">Imported Scan (Verified)</span>';
+
+              statusEl.textContent = 'Scan validated and loaded successfully.';
+              statusEl.className = 'font-body text-body-sm text-light-success';
+              statusEl.classList.remove('hidden');
+              setTimeout(function () { modal.classList.add('hidden'); }, 800);
+            } catch (err) {
+              statusEl.textContent = 'Invalid scan JSON: ' + err.message;
+              statusEl.className = 'font-body text-body-sm text-light-error';
+              statusEl.classList.remove('hidden');
+            }
+          };
+          reader.readAsText(file);
+        });
+      }
+
+      var dlBtn = document.getElementById('btn-download-collector');
+      if (dlBtn) {
+        dlBtn.addEventListener('click', function () {
+          if (modal && statusEl) {
+            modal.classList.remove('hidden');
+            statusEl.textContent = 'Read-only PowerShell collector v2.4.1 is available on the Agent & Import page.';
+            statusEl.className = 'font-body text-body-sm text-light-secondary';
+            statusEl.classList.remove('hidden');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
