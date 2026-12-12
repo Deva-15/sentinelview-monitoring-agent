@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SentinelView – Windows Service & Process Monitoring Agent
 
-# Run and deploy your AI Studio app
+SentinelView is a security monitoring project designed to monitor Windows processes and services, identify suspicious activity, and help users investigate potential security threats.
 
-This contains everything you need to run your app locally.
+## Features
+- Monitor running Windows processes.
+- Monitor Windows services.
+- Detect suspicious processes and services.
+- Analyze parent-child process relationships.
+- Audit startup programs.
+- Display security alerts through a web dashboard.
+- Manage alerts with status updates.
 
-View your app in AI Studio: https://ai.studio/apps/7400cae9-0290-433c-8d5c-039091783f50
+## Technologies Used
+- Python
+- FastAPI
+- HTML, CSS, JavaScript
+- Windows Process and Service Monitoring
+- REST API
+
+## Project Purpose
+The goal of SentinelView is to provide a simple security monitoring solution that helps identify suspicious system activity and supports basic security investigation.
 
 ## Run Locally
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Deva-15/sentinelview-monitoring-agent.git
+   ```
+2. Open the project folder.
+3. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Follow the project configuration instructions and start the backend and frontend.
 
-**Prerequisites:**  Node.js
+## Author
+Deva Kumar
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+GitHub: https://github.com/Deva-15
